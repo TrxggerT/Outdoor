@@ -1,0 +1,22 @@
+# Dependencies
+/vendor/
+
+# Environment/secrets
+.env
+config/secrets.php
+includes/db_prod.php
+
+# Uploaded files (don't commit user content)
+/uploads/
+/assets/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
